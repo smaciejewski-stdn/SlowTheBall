@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Slow the Ball
 
 Unity game project (C#)
@@ -16,3 +17,7 @@ Player controls a ball moving through an endless tunnel, avoiding obstacles and 
 - C#
 
 ## Group 2
+=======
+# SlowTheBall
+Projekt PPI
+>>>>>>> 0016af7db7e1846ddcc4ba3b6f29bb89e0356a04

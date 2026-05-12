@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['savegame_0',['SaveGame',['../class_save_load_manager.html#aa89f04dcb8149da048825924198c44f2',1,'SaveLoadManager']]],
+  ['saveglobalscore_1',['SaveGlobalScore',['../class_scoreboard_manager.html#a68eba91dea8662294a16f44b6a59783c',1,'ScoreboardManager']]],
+  ['saveloadmanager_2',['SaveLoadManager',['../class_save_load_manager.html',1,'']]],
+  ['savelocalscore_3',['SaveLocalScore',['../class_scoreboard_manager.html#a4026db8118e22f8fcb4af3e5dee0a7a7',1,'ScoreboardManager']]],
+  ['score_4',['score',['../class_score_entry.html#af365deecfb1dfd5634e718524ef11f49',1,'ScoreEntry']]],
+  ['scoreboardmanager_5',['ScoreboardManager',['../class_scoreboard_manager.html',1,'']]],
+  ['scoreboardpanel_6',['scoreboardPanel',['../class_u_i_manager.html#af9e29d75adc091940249784ddd7dc6a5',1,'UIManager']]],
+  ['scoreentry_7',['ScoreEntry',['../class_score_entry.html',1,'']]],
+  ['scores_8',['scores',['../class_game_data.html#a872bb62d4b919f9d23126757e0482d61',1,'GameData']]],
+  ['sfxon_9',['sfxOn',['../class_audio_manager.html#a00f59c54409f0912a9e9d5be6ab15c0d',1,'AudioManager.sfxOn'],['../class_game_data.html#af25fadd8a6fc4e21fc334f9a2ffddfc8',1,'GameData.sfxOn']]],
+  ['sfxsource_10',['sfxSource',['../class_audio_manager.html#af20e9441762e9b8086842802fd93fd69',1,'AudioManager']]],
+  ['showgameoverui_11',['ShowGameOverUI',['../class_u_i_manager.html#ac3636d002224eb4b5a65b68e5096c867',1,'UIManager']]],
+  ['showpausemenu_12',['ShowPauseMenu',['../class_u_i_manager.html#a7d27192a3040060abe307c1684dc2abd',1,'UIManager']]],
+  ['showscoreboard_13',['ShowScoreboard',['../class_u_i_manager.html#a172f52191b2d5b103cd249c4a810d7ba',1,'UIManager']]],
+  ['showtunnelchoice_14',['ShowTunnelChoice',['../class_u_i_manager.html#a3db3ef84aefb1b0250cc61f4a9030c29',1,'UIManager']]],
+  ['spawncheckpoint_15',['SpawnCheckpoint',['../class_tunnel_manager.html#ad50681ca097bcbbbdb3a7412edd9f828',1,'TunnelManager']]],
+  ['spawnrate_16',['spawnRate',['../class_obstacle_spawner.html#ad5a09c7e7ed030d90170c4fab3830743',1,'ObstacleSpawner']]],
+  ['speed_17',['speed',['../class_obstacle.html#a2f24f181be26fad313a46d08a0aec04b',1,'Obstacle.speed'],['../class_player_controller.html#a0928605583f0563cd84fe43119d336ec',1,'PlayerController.speed']]],
+  ['syncgamedata_18',['SyncGameData',['../class_account_manager.html#ab5b8c25703d67c8e933ddd5496452bb6',1,'AccountManager']]]
+];
